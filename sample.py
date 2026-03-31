@@ -3,11 +3,9 @@ def add_numbers(a, b):
     result = a + b
     print("Result is: " + str(result))
     return result
+    
 
-def main():
+if __name__ == "__main__":
     x = input("Enter first number: ")
     y = input("Enter second number: ")
     add_numbers(x, y)
-
-if __name__ == "__main__":
-    main()
